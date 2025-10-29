@@ -4,13 +4,16 @@
   "description": "Payload CMS 3.0 MCP Server - A specialized Model Context Protocol server for Payload CMS",
   "main": "server.js",
   "bin": {
-    "payload-cms-mcp": "./server.js"
+    "payload-cms-mcp": "./server.js",
+    "payload-cms-mcp-stdio": "./dist/stdio-server.js"
   },
   "scripts": {
     "test": "echo \"No tests specified\"",
     "start": "node server.js",
     "dev": "node server.js",
     "local": "node server.js",
+    "build": "tsc",
+    "stdio": "tsx stdio-server.ts",
     "prepublishOnly": "npm test"
   },
   "keywords": [
@@ -43,6 +46,8 @@
   },
   "devDependencies": {
     "@types/node": "^22.13.10",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
     "vercel": "^41.4.0"
   },
   "engines": {
